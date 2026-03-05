@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+temp.pdf
+Additional Questions.pdf
+chroma.db/
